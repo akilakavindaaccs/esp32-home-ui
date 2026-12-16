@@ -1,71 +1,116 @@
 <screen>
   <view style_bg_color="0x101b30" style_bg_opa="255" style_pad_all="0" style_border_width="0" scrollable="false">
     <lv_image x="0" y="0" src="img_wallpaper" clickable="false" />
-    <lv_label x="36" y="23" width="400" text="ESP32 Home" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_bg_opa="0" style_pad_all="0" clickable="false" />
-    <lv_label x="775" y="23" width="470" text="Colombo  ·  10:24  ·  Demo" long_mode="clip" style_text_color="0xdce3f0" style_text_font="montserrat_18" style_text_align="right" style_bg_opa="0" style_pad_all="0" clickable="false" />
-    <lv_label x="34" y="69" width="1100" text="Controls" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_40" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_label x="36" y="124" width="1150" text="Quick access  •  Visual state changes only" long_mode="clip" style_text_color="0xdce3f0" style_text_font="montserrat_20" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_obj x="28" y="627" width="1224" height="76" style_radius="34" style_bg_color="0xb9ddff" style_bg_opa="0" scrollable="false" clickable="false" style_bg_image_src="img_glass_1224_76_34_dock" style_border_width="0" style_pad_all="0">
+    <lv_label x="36" y="23" width="400" text="ESP32 Home" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_bg_opa="0" style_pad_all="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_label x="775" y="23" width="470" text="Colombo  ·  10:24  ·  Demo" long_mode="clip" style_text_color="0xdce3f0" style_text_font="montserrat_18" style_text_align="right" style_bg_opa="0" style_pad_all="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_label x="34" y="69" width="1100" text="Controls" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_40" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_label x="36" y="124" width="1150" text="Quick access  •  Visual state changes only" long_mode="clip" style_text_color="0xdce3f0" style_text_font="montserrat_20" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_obj x="28" y="627" width="1224" height="76" style_radius="34" style_bg_color="0xb9ddff" style_bg_opa="0" scrollable="false" clickable="false" style_bg_image_src="img_glass_1224_76_34_dock" style_border_width="0" style_pad_all="0" style_bg_grad_dir="none" style_shadow_width="0" style_outline_width="0" style_bg_image_recolor_opa="0">
       </lv_obj>
-    <lv_button x="40" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_border_width="0" style_pad_all="0">
+    <lv_button x="40" y="637" width="162" height="56" style_radius="28" scrollable="false">
+      <style name="v7_dock_item" />
+      <style name="v7_dock_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_home_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Home" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Home" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="home" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
-    <lv_button x="213" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_border_width="0" style_pad_all="0">
+    <lv_button x="213" y="637" width="162" height="56" style_radius="28" scrollable="false">
+      <style name="v7_dock_item" />
+      <style name="v7_dock_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_weather_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Weather" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Weather" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="weather" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
-    <lv_button x="386" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_border_width="0" style_pad_all="0">
+    <lv_button x="386" y="637" width="162" height="56" style_radius="28" scrollable="false">
+      <style name="v7_dock_item" />
+      <style name="v7_dock_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_map_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Maps" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Maps" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="maps" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
-    <lv_button x="559" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_border_width="0" style_pad_all="0">
+    <lv_button x="559" y="637" width="162" height="56" style_radius="28" scrollable="false">
+      <style name="v7_dock_item" />
+      <style name="v7_dock_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_music_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Music" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Music" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="music" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
-    <lv_button x="732" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_border_width="0" style_pad_all="0">
+    <lv_button x="732" y="637" width="162" height="56" style_radius="28" scrollable="false">
+      <style name="v7_dock_item" />
+      <style name="v7_dock_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_calendar_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Calendar" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Calendar" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="calendar" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
-    <lv_button x="905" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_border_width="0" style_pad_all="0">
+    <lv_button x="905" y="637" width="162" height="56" style_radius="28" scrollable="false">
+      <style name="v7_dock_item" />
+      <style name="v7_dock_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_settings_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Settings" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Settings" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="settings" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
-    <lv_button x="1078" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_opa-pressed="170" style_bg_opa="0" style_bg_image_src="img_glass_162_56_28_light" style_border_width="0" style_pad_all="0">
+    <lv_button x="1078" y="637" width="162" height="56" style_radius="28" scrollable="false" style_bg_image_src="img_glass_162_56_28_light">
+      <style name="v7_texture_surface" />
+      <style name="v7_texture_pressed" selector="pressed" />
       <lv_image x="10" y="12" src="img_control_32" clickable="false" />
-      <lv_label x="46" y="17" width="110" text="Controls" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <lv_label x="46" y="17" width="110" text="Controls" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_18" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
     </lv_button>
-    <lv_obj x="32" y="165" width="590" height="438" style_radius="30" style_bg_color="0xb9ddff" style_bg_opa="0" scrollable="false" clickable="false" style_bg_image_src="img_glass_590_438_30_teal" style_border_width="0" style_pad_all="0">
+    <lv_obj x="32" y="165" width="590" height="438" style_radius="30" style_bg_color="0xb9ddff" style_bg_opa="0" scrollable="false" clickable="false" style_bg_image_src="img_glass_590_438_30_teal" style_border_width="0" style_pad_all="0" style_bg_grad_dir="none" style_shadow_width="0" style_outline_width="0" style_bg_image_recolor_opa="0">
       </lv_obj>
-    <lv_label x="56" y="190" width="540" text="Connectivity" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_24" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_obj x="56" y="241" width="252" height="128" style_radius="32" style_bg_color="0x72798c" style_bg_opa="75" style_border_width="1" style_border_color="0xffffff" style_border_opa="38" style_pad_all="0" scrollable="false" clickable="false" />
-    <lv_label x="74" y="259" width="224" text="Wi-Fi" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_switch x="74" y="307" width="72" height="40" checked="true" ext_click_area="10" style_bg_color="0x52677e" style_bg_color-indicator-checked="0x34c759" />
-    <lv_obj x="326" y="241" width="252" height="128" style_radius="32" style_bg_color="0x72798c" style_bg_opa="75" style_border_width="1" style_border_color="0xffffff" style_border_opa="38" style_pad_all="0" scrollable="false" clickable="false" />
-    <lv_label x="344" y="259" width="224" text="Bluetooth LE" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_switch x="344" y="307" width="72" height="40" checked="true" ext_click_area="10" style_bg_color="0x52677e" style_bg_color-indicator-checked="0x34c759" />
-    <lv_obj x="56" y="387" width="252" height="128" style_radius="32" style_bg_color="0x72798c" style_bg_opa="75" style_border_width="1" style_border_color="0xffffff" style_border_opa="38" style_pad_all="0" scrollable="false" clickable="false" />
-    <lv_label x="74" y="405" width="224" text="Do not disturb" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_switch x="74" y="453" width="72" height="40" checked="false" ext_click_area="10" style_bg_color="0x52677e" style_bg_color-indicator-checked="0x34c759" />
-    <lv_obj x="326" y="387" width="252" height="128" style_radius="32" style_bg_color="0x72798c" style_bg_opa="75" style_border_width="1" style_border_color="0xffffff" style_border_opa="38" style_pad_all="0" scrollable="false" clickable="false" />
-    <lv_label x="344" y="405" width="224" text="Night mode" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_switch x="344" y="453" width="72" height="40" checked="false" ext_click_area="10" style_bg_color="0x52677e" style_bg_color-indicator-checked="0x34c759" />
-    <lv_obj x="640" y="165" width="608" height="438" style_radius="30" style_bg_color="0xb9ddff" style_bg_opa="0" scrollable="false" clickable="false" style_bg_image_src="img_glass_608_438_30_neutral" style_border_width="0" style_pad_all="0">
+    <lv_label x="56" y="190" width="540" text="Connectivity" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_24" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_obj x="56" y="241" width="252" height="128" style_radius="32" style_border_width="1" style_border_color="0xffffff" style_pad_all="0" scrollable="false" clickable="false" style_bg_color="0xadc9dc" style_bg_opa="90" style_bg_grad_color="0x576c80" style_bg_grad_dir="ver" style_border_opa="75" style_shadow_color="0x162638" style_shadow_width="12" style_shadow_opa="65" style_shadow_offset_y="4" />
+    <lv_label x="74" y="259" width="224" text="Wi-Fi" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_switch x="74" y="307" width="72" height="40" checked="true" ext_click_area="10">
+      <style name="v7_switch_track" />
+      <style name="v7_switch_indicator" selector="indicator" />
+      <style name="v7_switch_on" selector="indicator|checked" />
+      <style name="v7_switch_knob" selector="knob" />
+    </lv_switch>
+    <lv_obj x="326" y="241" width="252" height="128" style_radius="32" style_border_width="1" style_border_color="0xffffff" style_pad_all="0" scrollable="false" clickable="false" style_bg_color="0xadc9dc" style_bg_opa="90" style_bg_grad_color="0x576c80" style_bg_grad_dir="ver" style_border_opa="75" style_shadow_color="0x162638" style_shadow_width="12" style_shadow_opa="65" style_shadow_offset_y="4" />
+    <lv_label x="344" y="259" width="224" text="Bluetooth LE" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_switch x="344" y="307" width="72" height="40" checked="true" ext_click_area="10">
+      <style name="v7_switch_track" />
+      <style name="v7_switch_indicator" selector="indicator" />
+      <style name="v7_switch_on" selector="indicator|checked" />
+      <style name="v7_switch_knob" selector="knob" />
+    </lv_switch>
+    <lv_obj x="56" y="387" width="252" height="128" style_radius="32" style_border_width="1" style_border_color="0xffffff" style_pad_all="0" scrollable="false" clickable="false" style_bg_color="0xadc9dc" style_bg_opa="90" style_bg_grad_color="0x576c80" style_bg_grad_dir="ver" style_border_opa="75" style_shadow_color="0x162638" style_shadow_width="12" style_shadow_opa="65" style_shadow_offset_y="4" />
+    <lv_label x="74" y="405" width="224" text="Do not disturb" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_switch x="74" y="453" width="72" height="40" checked="false" ext_click_area="10">
+      <style name="v7_switch_track" />
+      <style name="v7_switch_indicator" selector="indicator" />
+      <style name="v7_switch_on" selector="indicator|checked" />
+      <style name="v7_switch_knob" selector="knob" />
+    </lv_switch>
+    <lv_obj x="326" y="387" width="252" height="128" style_radius="32" style_border_width="1" style_border_color="0xffffff" style_pad_all="0" scrollable="false" clickable="false" style_bg_color="0xadc9dc" style_bg_opa="90" style_bg_grad_color="0x576c80" style_bg_grad_dir="ver" style_border_opa="75" style_shadow_color="0x162638" style_shadow_width="12" style_shadow_opa="65" style_shadow_offset_y="4" />
+    <lv_label x="344" y="405" width="224" text="Night mode" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_22" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_switch x="344" y="453" width="72" height="40" checked="false" ext_click_area="10">
+      <style name="v7_switch_track" />
+      <style name="v7_switch_indicator" selector="indicator" />
+      <style name="v7_switch_on" selector="indicator|checked" />
+      <style name="v7_switch_knob" selector="knob" />
+    </lv_switch>
+    <lv_obj x="640" y="165" width="608" height="438" style_radius="30" style_bg_color="0xb9ddff" style_bg_opa="0" scrollable="false" clickable="false" style_bg_image_src="img_glass_608_438_30_neutral" style_border_width="0" style_pad_all="0" style_bg_grad_dir="none" style_shadow_width="0" style_outline_width="0" style_bg_image_recolor_opa="0">
       </lv_obj>
-    <lv_label x="664" y="190" width="550" text="Display &amp; sound" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_24" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_label x="664" y="248" width="550" text="Brightness" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_slider x="670" y="294" width="538" height="25" min_value="0" max_value="100" value="70" ext_click_area="12" style_bg_color="0x4b5062" style_bg_color-indicator="0xf2f3fa" style_bg_color-knob="0xffffff" style_pad_all-knob="8" />
-    <lv_label x="664" y="357" width="550" text="Volume" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" />
-    <lv_slider x="670" y="403" width="538" height="25" min_value="0" max_value="100" value="45" ext_click_area="12" style_bg_color="0x4b5062" style_bg_color-indicator="0xf2f3fa" style_bg_color-knob="0xffffff" style_pad_all-knob="8" />
-    <lv_button x="664" y="486" width="550" height="72" style_radius="36" scrollable="false" style_bg_opa-pressed="210">
+    <lv_label x="664" y="190" width="550" text="Display &amp; sound" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_24" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_label x="664" y="248" width="550" text="Brightness" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_slider x="670" y="294" width="538" height="25" min_value="0" max_value="100" value="70" ext_click_area="12">
+      <style name="v7_slider_track" />
+      <style name="v7_slider_fill" selector="indicator" />
+      <style name="v7_slider_knob" selector="knob" />
+      <style name="v7_slider_pressed" selector="knob|pressed" />
+    </lv_slider>
+    <lv_label x="664" y="357" width="550" text="Volume" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_text_align="left" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
+    <lv_slider x="670" y="403" width="538" height="25" min_value="0" max_value="100" value="45" ext_click_area="12">
+      <style name="v7_slider_track" />
+      <style name="v7_slider_fill" selector="indicator" />
+      <style name="v7_slider_knob" selector="knob" />
+      <style name="v7_slider_pressed" selector="knob|pressed" />
+    </lv_slider>
+    <lv_button x="664" y="486" width="550" height="72" style_radius="36" scrollable="false">
       <style name="style_button" />
-      <lv_label x="4" y="25" width="542" text="Back to Home" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_text_align="center" style_pad_all="0" style_bg_opa="0" clickable="false" />
+      <style name="v7_glass_pressed" selector="pressed" />
+      <lv_label x="4" y="25" width="542" text="Back to Home" long_mode="clip" style_text_color="0xffffff" style_text_font="montserrat_20" style_text_align="center" style_pad_all="0" style_bg_opa="0" clickable="false" style_text_opa="255" style_text_letter_space="0" style_text_line_space="0" style_border_width="0" style_shadow_width="0" style_outline_width="0" />
       <screen_create_event screen="home" trigger="clicked" anim_type="fade_in" duration="180" />
     </lv_button>
   </view>

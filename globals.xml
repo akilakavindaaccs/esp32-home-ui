@@ -37,34 +37,47 @@
     <data name="img_app_calendar" color_format="argb8888" src_path="images/app_calendar.png" />
     <data name="img_app_settings" color_format="argb8888" src_path="images/app_settings.png" />
     <data name="img_app_control" color_format="argb8888" src_path="images/app_control.png" />
-    <data name="img_glass_1224_76_34_dock" color_format="rgb565a8" src_path="images/glass_1224_76_34_dock.png" />
-    <data name="img_glass_162_56_28_light" color_format="rgb565a8" src_path="images/glass_162_56_28_light.png" />
-    <data name="img_glass_520_438_30_violet" color_format="rgb565a8" src_path="images/glass_520_438_30_violet.png" />
-    <data name="img_glass_678_438_30_neutral" color_format="rgb565a8" src_path="images/glass_678_438_30_neutral.png" />
-    <data name="img_glass_590_438_30_teal" color_format="rgb565a8" src_path="images/glass_590_438_30_teal.png" />
-    <data name="img_glass_608_438_30_neutral" color_format="rgb565a8" src_path="images/glass_608_438_30_neutral.png" />
-    <data name="img_glass_658_260_36_blue" color_format="rgb565a8" src_path="images/glass_658_260_36_blue.png" />
-    <data name="img_glass_191_153_28_blue" color_format="rgb565a8" src_path="images/glass_191_153_28_blue.png" />
-    <data name="img_glass_191_153_28_teal" color_format="rgb565a8" src_path="images/glass_191_153_28_teal.png" />
-    <data name="img_glass_191_153_28_rose" color_format="rgb565a8" src_path="images/glass_191_153_28_rose.png" />
-    <data name="img_glass_191_153_28_violet" color_format="rgb565a8" src_path="images/glass_191_153_28_violet.png" />
-    <data name="img_glass_191_153_28_neutral" color_format="rgb565a8" src_path="images/glass_191_153_28_neutral.png" />
-    <data name="img_glass_805_438_30_teal" color_format="rgb565a8" src_path="images/glass_805_438_30_teal.png" />
-    <data name="img_glass_393_438_30_neutral" color_format="rgb565a8" src_path="images/glass_393_438_30_neutral.png" />
-    <data name="img_glass_768_438_30_rose" color_format="rgb565a8" src_path="images/glass_768_438_30_rose.png" />
-    <data name="img_glass_430_438_30_neutral" color_format="rgb565a8" src_path="images/glass_430_438_30_neutral.png" />
-    <data name="img_glass_590_438_30_neutral" color_format="rgb565a8" src_path="images/glass_590_438_30_neutral.png" />
-    <data name="img_glass_164_104_22_blue" color_format="rgb565a8" src_path="images/glass_164_104_22_blue.png" />
-    <data name="img_glass_164_104_22_light" color_format="rgb565a8" src_path="images/glass_164_104_22_light.png" />
-    <data name="img_glass_164_104_22_violet" color_format="rgb565a8" src_path="images/glass_164_104_22_violet.png" />
-    <data name="img_glass_540_230_30_blue" color_format="rgb565a8" src_path="images/glass_540_230_30_blue.png" />
-    <data name="img_glass_658_230_30_neutral" color_format="rgb565a8" src_path="images/glass_658_230_30_neutral.png" />
-    <data name="img_glass_760_190_30_neutral" color_format="rgb565a8" src_path="images/glass_760_190_30_neutral.png" />
-    <data name="img_glass_438_190_30_neutral" color_format="rgb565a8" src_path="images/glass_438_190_30_neutral.png" />
+    <data name="img_glass_1224_76_34_dock" color_format="argb8888" src_path="images/glass_1224_76_34_dock.png" />
+    <data name="img_glass_162_56_28_light" color_format="argb8888" src_path="images/glass_162_56_28_light.png" />
+    <data name="img_glass_520_438_30_violet" color_format="argb8888" src_path="images/glass_520_438_30_violet.png" />
+    <data name="img_glass_678_438_30_neutral" color_format="argb8888" src_path="images/glass_678_438_30_neutral.png" />
+    <data name="img_glass_590_438_30_teal" color_format="argb8888" src_path="images/glass_590_438_30_teal.png" />
+    <data name="img_glass_608_438_30_neutral" color_format="argb8888" src_path="images/glass_608_438_30_neutral.png" />
+    <data name="img_glass_658_260_36_blue" color_format="argb8888" src_path="images/glass_658_260_36_blue.png" />
+    <data name="img_glass_191_153_28_blue" color_format="argb8888" src_path="images/glass_191_153_28_blue.png" />
+    <data name="img_glass_191_153_28_teal" color_format="argb8888" src_path="images/glass_191_153_28_teal.png" />
+    <data name="img_glass_191_153_28_rose" color_format="argb8888" src_path="images/glass_191_153_28_rose.png" />
+    <data name="img_glass_191_153_28_violet" color_format="argb8888" src_path="images/glass_191_153_28_violet.png" />
+    <data name="img_glass_191_153_28_neutral" color_format="argb8888" src_path="images/glass_191_153_28_neutral.png" />
+    <data name="img_glass_805_438_30_teal" color_format="argb8888" src_path="images/glass_805_438_30_teal.png" />
+    <data name="img_glass_393_438_30_neutral" color_format="argb8888" src_path="images/glass_393_438_30_neutral.png" />
+    <data name="img_glass_768_438_30_rose" color_format="argb8888" src_path="images/glass_768_438_30_rose.png" />
+    <data name="img_glass_430_438_30_neutral" color_format="argb8888" src_path="images/glass_430_438_30_neutral.png" />
+    <data name="img_glass_590_438_30_neutral" color_format="argb8888" src_path="images/glass_590_438_30_neutral.png" />
+    <data name="img_glass_164_104_22_blue" color_format="argb8888" src_path="images/glass_164_104_22_blue.png" />
+    <data name="img_glass_164_104_22_light" color_format="argb8888" src_path="images/glass_164_104_22_light.png" />
+    <data name="img_glass_164_104_22_violet" color_format="argb8888" src_path="images/glass_164_104_22_violet.png" />
+    <data name="img_glass_540_230_30_blue" color_format="argb8888" src_path="images/glass_540_230_30_blue.png" />
+    <data name="img_glass_658_230_30_neutral" color_format="argb8888" src_path="images/glass_658_230_30_neutral.png" />
+    <data name="img_glass_760_190_30_neutral" color_format="argb8888" src_path="images/glass_760_190_30_neutral.png" />
+    <data name="img_glass_438_190_30_neutral" color_format="argb8888" src_path="images/glass_438_190_30_neutral.png" />
   </images>
   <styles>
     <style name="style_glass" border_width="0" border_color="0xe7f4ff" border_opa="0" shadow_width="0" shadow_offset_y="5" shadow_color="0x091a32" shadow_opa="65" pad_all="0" />
-    <style name="style_button" bg_color="0x777e91" bg_opa="75" border_width="1" border_color="0xffffff" border_opa="45" pad_all="0" bg_grad_color="0x424758" bg_grad_dir="ver" />
-    <style name="style_button_active" bg_color="0xadb6cb" bg_opa="140" border_width="1" border_color="0xffffff" border_opa="100" pad_all="0" bg_grad_color="0x646f89" bg_grad_dir="ver" />
+    <style name="style_button" pad_all="0" bg_color="0xb9cce5" bg_opa="105" bg_grad_dir="ver" bg_grad_color="0x536580" border_width="0" outline_width="1" outline_color="0xf1f8ff" outline_opa="85" outline_pad="-1" shadow_width="15" shadow_color="0x101b30" shadow_opa="75" shadow_offset_y="4" text_color="0xffffff" />
+    <style name="style_button_active" pad_all="0" bg_color="0xe9f3ff" bg_opa="172" bg_grad_dir="ver" bg_grad_color="0x809bb9" border_width="0" outline_width="1" outline_color="0xffffff" outline_opa="150" outline_pad="-1" shadow_width="17" shadow_color="0x101b30" shadow_opa="85" shadow_offset_y="4" text_color="0xffffff" />
+    <style name="v7_glass_pressed" bg_color="0xe1edff" bg_opa="195" bg_grad_dir="ver" bg_grad_color="0x7b98b6" outline_width="1" outline_color="0xffffff" outline_opa="180" outline_pad="-1" shadow_width="7" shadow_opa="70" shadow_offset_y="2" />
+    <style name="v7_texture_surface" pad_all="0" bg_opa="0" bg_grad_dir="none" border_width="0" outline_width="0" shadow_width="0" shadow_opa="0" bg_image_recolor_opa="0" />
+    <style name="v7_texture_pressed" bg_color="0xffffff" bg_opa="0" bg_grad_dir="none" bg_image_recolor="0xffffff" bg_image_recolor_opa="48" outline_width="1" outline_color="0xffffff" outline_opa="160" outline_pad="-1" shadow_width="0" />
+    <style name="v7_dock_item" pad_all="0" bg_color="0xe7f0ff" bg_opa="0" bg_grad_dir="none" border_width="0" outline_width="0" shadow_width="0" shadow_opa="0" />
+    <style name="v7_dock_pressed" bg_color="0xffffff" bg_opa="52" bg_grad_dir="none" outline_width="1" outline_color="0xffffff" outline_opa="85" outline_pad="-1" shadow_width="0" />
+    <style name="v7_switch_track" radius="1000" bg_color="0x485569" bg_opa="240" bg_grad_dir="none" border_width="1" border_color="0xffffff" border_opa="65" pad_all="2" outline_width="0" shadow_width="0" anim_duration="160" />
+    <style name="v7_switch_indicator" radius="1000" bg_color="0x34c759" bg_opa="0" bg_grad_dir="none" border_width="0" pad_all="0" shadow_width="0" />
+    <style name="v7_switch_on" radius="1000" bg_color="0x34c759" bg_opa="255" bg_grad_dir="ver" bg_grad_color="0x23a64d" border_width="0" />
+    <style name="v7_switch_knob" radius="1000" bg_color="0xffffff" bg_opa="255" bg_grad_dir="ver" bg_grad_color="0xe8eef5" border_width="0" pad_all="-2" shadow_width="6" shadow_color="0x192332" shadow_opa="90" shadow_offset_y="2" />
+    <style name="v7_slider_track" radius="1000" bg_color="0x384658" bg_opa="220" bg_grad_dir="none" border_width="1" border_color="0xffffff" border_opa="58" pad_all="0" outline_width="0" shadow_width="0" />
+    <style name="v7_slider_fill" radius="1000" bg_color="0xf8fbff" bg_opa="255" bg_grad_dir="ver" bg_grad_color="0xc2d5e9" border_width="0" shadow_width="0" />
+    <style name="v7_slider_knob" radius="1000" bg_color="0xffffff" bg_opa="255" bg_grad_dir="ver" bg_grad_color="0xe6eef8" border_width="1" border_color="0xffffff" border_opa="220" pad_all="5" shadow_width="8" shadow_color="0x182438" shadow_opa="100" shadow_offset_y="2" />
+    <style name="v7_slider_pressed" bg_color="0xe6f3ff" bg_opa="255" shadow_width="12" shadow_color="0x132439" shadow_opa="105" />
   </styles>
 </globals>
