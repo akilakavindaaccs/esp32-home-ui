@@ -1,9 +1,5 @@
 <screen>
-  <view style_bg_color="0x101b30" style_bg_opa="255" scrollable="false">
-    <lv_label x="40" y="40" text="LVGL preview check" style_text_color="0xffffff"/>
-    <lv_button x="40" y="100" width="240" height="64">
-      <lv_label text="Open home" align="center"/>
-      <screen_create_event screen="home" trigger="clicked"/>
-    </lv_button>
+  <view style_bg_color="0x101b30">
+    <lv_label text="ESP32 Home - preview test" align="center" style_text_color="0xffffff"/>
   </view>
 </screen>

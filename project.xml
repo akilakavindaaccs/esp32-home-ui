@@ -1,8 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
-<project name="esp32_home" lvgl_version="9.6.0">
+<project name="esp32_home" lvgl_version="9.5.0" theme="simple">
   <targets>
     <target name="esp32_p4">
-      <display width="1280" height="720" />
+      <display width="1280" height="720"/>
     </target>
   </targets>
 </project>
