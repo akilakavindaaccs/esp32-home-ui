@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <globals>
   <fonts>
-    <bin name="montserrat_16" src_path="fonts/Montserrat-Medium.ttf" size="16" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_18" src_path="fonts/Montserrat-Medium.ttf" size="18" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_20" src_path="fonts/Montserrat-Medium.ttf" size="20" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_22" src_path="fonts/Montserrat-Medium.ttf" size="22" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_24" src_path="fonts/Montserrat-Medium.ttf" size="24" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_32" src_path="fonts/Montserrat-Medium.ttf" size="32" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_40" src_path="fonts/Montserrat-Medium.ttf" size="40" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_48" src_path="fonts/Montserrat-Medium.ttf" size="48" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_64" src_path="fonts/Montserrat-Medium.ttf" size="64" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_88" src_path="fonts/Montserrat-Medium.ttf" size="88" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
-    <bin name="montserrat_112" src_path="fonts/Montserrat-Medium.ttf" size="112" bpp="4" as_file="false" range="0x20-0x7F" symbols="°·×•–—’←→↑↓" />
+    <tiny_ttf name="montserrat_16" src_path="fonts/Montserrat-Medium.ttf" size="16" as_file="true" />
+    <tiny_ttf name="montserrat_18" src_path="fonts/Montserrat-Medium.ttf" size="18" as_file="true" />
+    <tiny_ttf name="montserrat_20" src_path="fonts/Montserrat-Medium.ttf" size="20" as_file="true" />
+    <tiny_ttf name="montserrat_22" src_path="fonts/Montserrat-Medium.ttf" size="22" as_file="true" />
+    <tiny_ttf name="montserrat_24" src_path="fonts/Montserrat-Medium.ttf" size="24" as_file="true" />
+    <tiny_ttf name="montserrat_32" src_path="fonts/Montserrat-Medium.ttf" size="32" as_file="true" />
+    <tiny_ttf name="montserrat_40" src_path="fonts/Montserrat-Medium.ttf" size="40" as_file="true" />
+    <tiny_ttf name="montserrat_48" src_path="fonts/Montserrat-Medium.ttf" size="48" as_file="true" />
+    <tiny_ttf name="montserrat_64" src_path="fonts/Montserrat-Medium.ttf" size="64" as_file="true" />
+    <tiny_ttf name="montserrat_88" src_path="fonts/Montserrat-Medium.ttf" size="88" as_file="true" />
+    <tiny_ttf name="montserrat_112" src_path="fonts/Montserrat-Medium.ttf" size="112" as_file="true" />
   </fonts>
   <images>
     <data name="img_wallpaper" color_format="rgb565" src_path="images/wallpaper.png" />

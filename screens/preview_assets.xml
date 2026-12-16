@@ -1,0 +1,8 @@
+<screen>
+  <view style_bg_color="0x101b30" style_bg_opa="255" style_pad_all="0" scrollable="false">
+    <lv_image x="0" y="0" src="img_wallpaper"/>
+    <lv_label x="45" y="40" text="Font and image check" style_text_color="0xffffff" style_text_font="montserrat_48"/>
+    <lv_label x="45" y="130" text="Montserrat 112" style_text_color="0xffffff" style_text_font="montserrat_112"/>
+    <lv_image x="45" y="300" src="img_app_weather"/>
+  </view>
+</screen>
