@@ -1,13 +1,9 @@
-# ESP32 Home UI
+# ESP32 Home UI — V6
 
-Private LVGL Pro UI testing project — V6 Dynamic Liquid Glass, 1280 × 720. UI only; no device firmware or OTA configuration.
-
-## Initial import pending
-
-Import the existing V6 UI package into the repository root, including `project.xml`, `globals.xml`, `screens/`, `images/`, and the locally prepared `fonts/` directory. The project cannot render until these resources are present. Keep the repository private and retain applicable asset licenses.
+Private LVGL Pro UI project (1280 × 720). The repository root contains `project.xml`, `globals.xml`, seven editable XML screens, 48 original PNG assets, and the upstream Montserrat font with its SIL Open Font License.
 
 ## Online preview
 
-Open https://viewer.lvgl.io/ and load https://github.com/akilakavindaaccs/esp32-home-ui after signing in with GitHub. Private repository viewing requires an LVGL subscription. Open `screens/home.xml` to preview the home screen.
+Open https://viewer.lvgl.io/ and load https://github.com/akilakavindaaccs/esp32-home-ui/tree/main after signing into GitHub. Private repository viewing requires the appropriate LVGL subscription. Select `screens/home.xml`.
 
-The standard viewer displays the XML/static glass fallback; the experimental C optical renderer requires custom compilation.
+The XML preview uses the V6 static-glass fallback. Experimental native C refraction, firmware, and OTA are not included in this UI-only import. The online renderer has not been tested from this environment.
